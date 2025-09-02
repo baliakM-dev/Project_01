@@ -2,7 +2,7 @@
 1. Objekty so zložitou konfiguráciou (Builder). 
 2. Potrebu vytvárať rôzne typy objektov na základe kontextu (Factory). 
 3. Udalosti, na ktoré musí reagovať viacero častí systému (Observer). 
-4. Dostatok logiky na precvičenie SOLID princípov.
+4. Dostatok logiky na precvičenie [SOLID](./solid.md) princípov.
 
 - [ULOHA 1 Návrh a implementácia základných doménových modelov](./uloha_01.md)
 - [ULOHA 2  Implementácia Builder Vzoru pre triedu `Order`](./uloha_02.md)
